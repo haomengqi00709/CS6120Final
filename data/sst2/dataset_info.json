@@ -1,0 +1,37 @@
+{
+  "dataset": "SST-2",
+  "source": "GLUE benchmark",
+  "num_samples": 872,
+  "num_train": 67349,
+  "labels": {
+    "0": "negative",
+    "1": "positive"
+  },
+  "sample_entries": [
+    {
+      "sentence": "it 's a charming and often affecting journey . ",
+      "label": 1,
+      "label_text": "positive"
+    },
+    {
+      "sentence": "unflinchingly bleak and desperate ",
+      "label": 0,
+      "label_text": "negative"
+    },
+    {
+      "sentence": "allows us to hope that nolan is poised to embark a major career as a commercial yet inventive filmmaker . ",
+      "label": 1,
+      "label_text": "positive"
+    },
+    {
+      "sentence": "the acting , costumes , music , cinematography and sound are all astounding given the production 's austere locales . ",
+      "label": 1,
+      "label_text": "positive"
+    },
+    {
+      "sentence": "it 's slow -- very , very slow . ",
+      "label": 0,
+      "label_text": "negative"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "name": "Mengqi (Jason) Hao",
+  "summary": "Jason Hao is a data-driven professional with a background in quantitative analysis and public policy, now pursuing a Master’s in Artificial Intelligence at Northeastern University. He combines analytical rigor, creative problem-solving, and a human-centered mindset to bridge government, data, and AI innovation.",
+  "profile_version": "v1.0",
+  "sections": {
+    "personal_lifestyle": [
+      {
+        "id": 1,
+        "fact": "Jason prefers working in quiet spaces that still have a few people around — like calm libraries or small coffee shops — because a little presence of others helps him stay focused."
+      },
+      {
+        "id": 2,
+        "fact": "He plays tennis once or twice a week as part of his weekly routine."
+      },
+      {
+        "id": 3,
+        "fact": "He tends to be more productive at night when his mind feels clearer, though he hopes to transition into an early-rising, efficient routine."
+      },
+      {
+        "id": 4,
+        "fact": "Jason likes listening to light, soothing music while working."
+      },
+      {
+        "id": 5,
+        "fact": "To relax, he enjoys chemistry experiments during winter, and playing tennis in summer. He also likes spending time with friends at a cozy cabin."
+      },
+      {
+        "id": 6,
+        "fact": "He finds inspiration in people, yet prefers to think through problems independently rather than follow others’ advice."
+      },
+      {
+        "id": 7,
+        "fact": "Jason describes himself as a spontaneous, flexible person who doesn’t over-plan everything."
+      },
+      {
+        "id": 8,
+        "fact": "He enjoys a minimalistic workspace but finds that using two monitors makes him significantly more efficient."
+      },
+      {
+        "id": 9,
+        "fact": "Among the cities he has visited, Hong Kong is his favorite so far — mainly for its food and energy."
+      },
+      {
+        "id": 10,
+        "fact": "He enjoys both bustling cities like New York and calm seaside towns, as long as he can observe how people live in different ways."
+      }
+    ],
+    "mindset_and_values": [
+      {
+        "id": 11,
+        "fact": "In team settings, Jason naturally takes on the role of an executor — someone who focuses on getting things done and turning ideas into concrete progress."
+      },
+      {
+        "id": 12,
+        "fact": "Jason is driven by his dreams and by his determination to stay true to his own ideas, even when things get difficult."
+      },
+      {
+        "id": 13,
+        "fact": "He prefers leading projects, as he enjoys seeing progress and guiding things toward completion."
+      },
+      {
+        "id": 14,
+        "fact": "He’s been learning to give himself more time to stay consistent — especially as he transitions into the AI field."
+      },
+      {
+        "id": 15,
+        "fact": "Jason enjoys problem-solving — slowly exploring opportunities hidden within the current AI transformation."
+      },
+      {
+        "id": 16,
+        "fact": "When faced with uncertainty, he tends to hesitate and weigh options carefully, though he hopes to become more decisive in the future."
+      },
+      {
+        "id": 17,
+        "fact": "He describes himself as someone with creative ideas but who sometimes struggles to stay committed to them. He hopes to become more consistent in following through."
+      },
+      {
+        "id": 18,
+        "fact": "His curiosity for AI began when he realized that much of his previous knowledge had lost its 'moat' — he wanted to be among the first to truly understand and shape this new field."
+      },
+      {
+        "id": 19,
+        "fact": "Jason doesn’t point to one specific memorable moment, but values the ongoing process of working hard, staying persistent, and keeping that effort consistent over time."
+      },
+      {
+        "id": 20,
+        "fact": "His ideal future is to build AI products that reflect his ideas — like his translation tool — and have real users who enjoy using them. He hopes for a work environment that balances meaningful creation with flexibility, ideally including a 'work from anywhere' month each year."
+      }
+    ],
+    "professional_experience_and_ai_projects": [
+      {
+        "id": 21,
+        "fact": "Jason currently serves as a business analyst at Service Canada, where he has developed dashboards and performance analytics for social benefit programs."
+      },
+      {
+        "id": 22,
+        "fact": "He designed and deployed interactive dashboards using SAS Viya to streamline decision-making across Integrity Services programs."
+      },
+      {
+        "id": 23,
+        "fact": "He led the production of the monthly Branch Performance Package, summarizing over a hundred key metrics for senior management."
+      },
+      {
+        "id": 24,
+        "fact": "Jason automated the extraction of ERB data into a weekly monitoring process for Integrity Operations."
+      },
+      {
+        "id": 25,
+        "fact": "He covered multiple reporting and analytical responsibilities while colleagues were on leave, demonstrating leadership and reliability."
+      },
+      {
+        "id": 26,
+        "fact": "He created a productivity dashboard for Ontario management, improving their oversight of case workloads."
+      },
+      {
+        "id": 27,
+        "fact": "Jason updated and standardized the Branch Performance Package guide, ensuring consistent methodologies."
+      },
+      {
+        "id": 28,
+        "fact": "He developed dynamic reports and dashboards on SAS Viya, enabling real-time data visualization."
+      },
+      {
+        "id": 29,
+        "fact": "He has extensive experience validating administrative data for CPP, OAS, and EI programs."
+      },
+      {
+        "id": 30,
+        "fact": "At Transport Canada, he worked as a Research Officer focusing on risk rating analysis and inspection planning."
+      },
+      {
+        "id": 31,
+        "fact": "He contributed to a new risk score development initiative and wrote validation methodologies for inspection planning."
+      },
+      {
+        "id": 32,
+        "fact": "Jason received the 2020–2021 Appreciation Award from Transport Canada for his analytical contributions."
+      },
+      {
+        "id": 33,
+        "fact": "At Fisheries and Oceans Canada, he conducted economic impact assessments on fishing quota allocations."
+      },
+      {
+        "id": 34,
+        "fact": "He analyzed ocean fishery sustainability and contributed to policies balancing economic and environmental goals."
+      },
+      {
+        "id": 35,
+        "fact": "At Global Affairs Canada, he worked in the Chief Economist Office, analyzing global city development and trade potential."
+      },
+      {
+        "id": 36,
+        "fact": "Jason attended international events such as the African Development Bank CEO’s speech at Global Affairs Canada."
+      },
+      {
+        "id": 37,
+        "fact": "He mentored co-op students and guided them in data management and reporting practices."
+      },
+      {
+        "id": 38,
+        "fact": "Jason explored AI applications for improving government workflows, including address validation using LLMs."
+      },
+      {
+        "id": 39,
+        "fact": "He developed a model combining TF-IDF vectorization, PCA, and KNN for address similarity detection."
+      },
+      {
+        "id": 40,
+        "fact": "He implemented address matching pipelines optimized for large datasets using incremental models."
+      },
+      {
+        "id": 41,
+        "fact": "Jason built bilingual PowerPoint translation tools that preserve layout and formatting automatically."
+      },
+      {
+        "id": 42,
+        "fact": "He designed a ‘Smart Fridge System Framework’ that integrates YOLOv8, CNN freshness prediction, and LLM-based dietary insights."
+      },
+      {
+        "id": 43,
+        "fact": "His Smart Fridge project demonstrated a full AI pipeline — detection, classification, structured output, and recommendation."
+      },
+      {
+        "id": 44,
+        "fact": "He built a nutrition-focused retrieval system that ranks PubMed studies using BM25 and metadata-aware re-ranking."
+      },
+      {
+        "id": 45,
+        "fact": "He integrated Streamlit interfaces into retrieval systems for biomedical data visualization."
+      },
+      {
+        "id": 46,
+        "fact": "Jason participates in an AI research group exploring generative models, RAG, fine-tuning, and interpretability."
+      },
+      {
+        "id": 47,
+        "fact": "He is learning about LoRA fine-tuning and internal representation probing to enhance domain-specific models."
+      },
+      {
+        "id": 48,
+        "fact": "He experiments with VLM-based automatic annotation and semi-supervised labeling methods."
+      },
+      {
+        "id": 49,
+        "fact": "Jason has explored multi-modal pipelines combining OCR, CLIP, and YOLO for grocery product origin detection."
+      },
+      {
+        "id": 50,
+        "fact": "He built a hybrid translation system leveraging layout-aware JSON extraction and visual verification."
+      },
+      {
+        "id": 51,
+        "fact": "He frequently designs AI architectures with modular pipelines — detection, alignment, reasoning, and presentation."
+      },
+      {
+        "id": 52,
+        "fact": "Jason is deeply familiar with large-scale SAS and Python data environments, including Viya and Pandas pipelines."
+      },
+      {
+        "id": 53,
+        "fact": "He developed dashboards that improved adjudication management for Integrity Services in Canada."
+      },
+      {
+        "id": 54,
+        "fact": "He wrote briefing notes and infographics used by senior management to inform decision-making."
+      },
+      {
+        "id": 55,
+        "fact": "He has strong stakeholder communication skills, often bridging data teams and operational staff."
+      },
+      {
+        "id": 56,
+        "fact": "Jason collaborated across Integrity, Operations, and BISB branches to align data and reporting logic."
+      },
+      {
+        "id": 57,
+        "fact": "He has a proven record of completing ad hoc data requests efficiently, with over 30 custom analyses delivered."
+      },
+      {
+        "id": 58,
+        "fact": "He turned repetitive tasks into automated pipelines, reducing manual reporting time significantly."
+      },
+      {
+        "id": 59,
+        "fact": "Jason is recognized for balancing technical rigor with clear communication in reports and dashboards."
+      },
+      {
+        "id": 60,
+        "fact": "He uses both SAS and Python to clean, aggregate, and validate complex administrative datasets."
+      },
+      {
+        "id": 61,
+        "fact": "His professional goal is to bridge public-sector data analytics with modern AI-driven automation."
+      },
+      {
+        "id": 62,
+        "fact": "He has been exploring serverless GPU pricing and model deployment strategies for AI inference pipelines."
+      },
+      {
+        "id": 63,
+        "fact": "Jason studies algorithmic foundations and optimization methods, including dynamic programming and asymptotic analysis."
+      },
+      {
+        "id": 64,
+        "fact": "He applies learned algorithmic principles to AI inference and model optimization tasks."
+      },
+      {
+        "id": 65,
+        "fact": "He is developing a long-term vision of integrating AI with real-world applications such as government translation, sustainability, and consumer transparency."
+      },
+      {
+        "id": 66,
+        "fact": "Jason aims to build AI tools that make complex systems — from social benefits to trade — more human and transparent."
+      },
+      {
+        "id": 67,
+        "fact": "He brings together global, policy, and technical experience to design AI solutions that balance innovation and governance."
+      },
+      {
+        "id": 68,
+        "fact": "He has explored CLIP and OCR fusion pipelines for visual-semantic alignment in multilingual contexts."
+      },
+      {
+        "id": 69,
+        "fact": "Jason’s overarching goal is to combine technical depth, product thinking, and social impact through AI."
+      },
+      {
+        "id": 70,
+        "fact": "He believes that the best AI systems are those that make people’s work easier while preserving their creativity and intent."
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+myenv/
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files (too large for git)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Outputs and logs
+outputs/
+*.log
+*.out
+
+# Data files (keep structure, ignore large datasets)
+data/sst2/*.arrow
+data/wikitext2/*.arrow
+*.arrow
+
+# Hugging Face cache
+.cache/
+.huggingface/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Project specific
+pipeline_results.json
+training_output.log
+phase4_output.log
+phase5_output.log
+ablation_output.log
+knowledge_test_output.log
+
